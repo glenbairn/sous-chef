@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "public",
+  "crons": [
+    { "path": "/api/draft", "schedule": "0 14 * * 1" }
+  ]
+}

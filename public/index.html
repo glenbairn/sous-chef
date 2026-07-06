@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sous-Chef</title>
+<meta name="theme-color" content="#2E7D5B">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login" class="login" hidden>
+  <div class="login-card">
+    <div class="logo">Sous-Chef</div>
+    <p class="muted">Your family's meal-planning sous-chef</p>
+    <input id="pin" type="password" inputmode="numeric" placeholder="PIN" autocomplete="off">
+    <button id="loginBtn" class="btn primary wide">Unlock</button>
+    <p id="loginErr" class="err"></p>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header>
+    <span class="logo">Sous-Chef</span>
+    <span id="headSub" class="muted"></span>
+  </header>
+  <main id="view"></main>
+  <nav class="tabs">
+    <button data-tab="plan" class="on">Plan</button>
+    <button data-tab="grocery">Grocery</button>
+    <button data-tab="pantry">Pantry</button>
+    <button data-tab="meals">Meals</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+</body>
+</html>
